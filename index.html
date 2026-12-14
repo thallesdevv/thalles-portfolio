@@ -112,8 +112,8 @@ h1{font-size:clamp(26px,5vw,38px);font-weight:700;color:#fff;letter-spacing:-.02
 </style>
 </head>
 <body>
-<div class="win">
-  <div class="bar"><i></i><i></i><i></i><span class="title">thalles@portfolio: ~</span><button class="lang" id="lang" type="button" aria-label="Mudar idioma">EN</button></div>
+<main class="win">
+  <div class="bar"><i></i><i></i><i></i><span class="title">thalles@portfolio: ~</span><button class="lang" id="lang" type="button" aria-label="Mudar para inglês">EN</button></div>
   <div class="term" id="term">
     <div id="log" aria-live="polite">
       <!-- conteúdo estático: aparece sem JavaScript e para buscadores -->
@@ -122,10 +122,10 @@ h1{font-size:clamp(26px,5vw,38px);font-weight:700;color:#fff;letter-spacing:-.02
       <div class="blk"><div class="cmd"><b>~</b> $ <em>ls experiencia/</em></div><div class="out"><div class="row"><span class="d">set 2026 → hoje</span><span class="k">Desenvolvedor SaaS <small>@ Zentra</small></span></div><div class="row"><span class="d">ago 2026 → hoje</span><span class="k">Estagiário Dev Web <small>@ Fluvi · remoto</small></span></div><div class="row"><span class="d">jul 2026 → hoje</span><span class="k">Estagiário Suporte de TI <small>@ Prefeitura de Ilhabela</small></span></div></div></div>
       <div class="blk"><div class="cmd"><b>~</b> $ <em>contato --listar</em></div><div class="out links"><a href="curriculo-thalles-oliveira.pdf">curriculo.pdf</a><a href="https://wa.me/5512991971498">whatsapp</a><a href="https://www.linkedin.com/in/thallessoliveira/">linkedin</a><a href="https://github.com/thallesdevv">github</a></div></div>
     </div>
-    <div class="prompt hidden" id="prompt"><label for="cmd"><b>~</b> $ </label><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="send" placeholder="digite help"></div>
+    <div class="prompt hidden" id="prompt"><label for="cmd"><b>~</b> $ </label><input id="cmd" aria-label="Digite um comando" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="send" placeholder="digite help"></div>
   </div>
-</div>
-<div class="chips hidden" id="chips"></div>
+</main>
+<div class="chips hidden" id="chips" role="group" aria-label="Atalhos de comandos"></div>
 <p class="hint hidden" id="hint"></p>
 
 <script>
@@ -150,7 +150,8 @@ h1{font-size:clamp(26px,5vw,38px);font-weight:700;color:#fff;letter-spacing:-.02
       ls:'sobre.txt  experiencia/  projetos/  formacao.txt  curriculo.pdf',
       exit:'daqui não tem saída 😄 digite <span class="k">contato</span>',
       lang:"idioma: português ✓",
-      chips:["sobre","experiencia","projetos","contato","help","clear"], cvChip:"curriculo.pdf ↓"
+      chips:["sobre","experiencia","projetos","contato","help","clear"], cvChip:"curriculo.pdf ↓",
+      inputLabel:"Digite um comando", chipsLabel:"Atalhos de comandos", langLabel:"Mudar para inglês"
     },
     en:{
       role:"web developer · saas · ilhabela, brazil", open:"open to internship roles", now:"now",
@@ -169,7 +170,8 @@ h1{font-size:clamp(26px,5vw,38px);font-weight:700;color:#fff;letter-spacing:-.02
       ls:'about.txt  experience/  projects/  education.txt  resume.pdf',
       exit:'there\'s no exit here 😄 type <span class="k">contact</span>',
       lang:"language: english ✓",
-      chips:["about","experience","projects","contact","help","clear"], cvChip:"resume.pdf ↓"
+      chips:["about","experience","projects","contact","help","clear"], cvChip:"resume.pdf ↓",
+      inputLabel:"Type a command", chipsLabel:"Command shortcuts", langLabel:"Switch to Portuguese"
     }
   };
   var lang="pt"; try{if(localStorage.getItem("lang")==="en")lang="en"}catch(e){}
@@ -217,16 +219,16 @@ h1{font-size:clamp(26px,5vw,38px);font-weight:700;color:#fff;letter-spacing:-.02
     var cv=document.createElement("button");cv.className="chip main";cv.type="button";cv.textContent=t().cvChip;
     cv.onclick=function(){window.open(t().cv,"_blank","noopener")};chips.appendChild(cv);
     t().chips.forEach(function(n){var b=document.createElement("button");b.className="chip";b.type="button";b.textContent=n;b.onclick=function(){run(n)};chips.appendChild(b)});
-    input.placeholder=t().ph;hint.textContent=t().hint;
-    langBtn.textContent=lang==="en"?"PT":"EN";
+    input.placeholder=t().ph;input.setAttribute("aria-label",t().inputLabel);hint.textContent=t().hint;
+    langBtn.textContent=lang==="en"?"PT":"EN";langBtn.setAttribute("aria-label",t().langLabel);chips.setAttribute("aria-label",t().chipsLabel);
     document.documentElement.lang=lang==="en"?"en":"pt-BR";
   }
 
   async function intro(){
-    busy=true;log.innerHTML="";
+    busy=true;log.setAttribute("aria-live","off");log.innerHTML=""; // a animação não é lida letra por letra pelo leitor de tela
     var seq=t().intro;
     for(var i=0;i<seq.length;i++){await line(seq[i][0],R[seq[i][1]]());await sleep(160)}
-    busy=false;skip=reduce;
+    busy=false;skip=reduce;log.setAttribute("aria-live","polite");
     prompt.classList.remove("hidden");chips.classList.remove("hidden");hint.classList.remove("hidden");
     if(matchMedia("(pointer:fine)").matches)input.focus({preventScroll:true});
   }
