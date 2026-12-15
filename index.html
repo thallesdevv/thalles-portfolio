@@ -4,26 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Thalles Oliveira | Desenvolvedor Web</title>
-<meta name="description" content="Thalles Oliveira, desenvolvedor web e de produtos SaaS na Zentra e estudante de Engenharia de Software. Aberto a vagas de estágio.">
+<meta name="description" content="Thalles Oliveira, desenvolvedor web em Ilhabela, SP. Co-fundador da Zentra, estudante de Engenharia de Software e em busca de estágio em desenvolvimento.">
 <link rel="canonical" href="https://thalles-oliveira.vercel.app/">
-<meta name="theme-color" content="#0b0d0c">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Thalles Oliveira">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:url" content="https://thalles-oliveira.vercel.app/">
 <meta property="og:title" content="Thalles Oliveira | Desenvolvedor Web">
-<meta property="og:description" content="Desenvolvedor web e SaaS na Zentra, estudante de Engenharia de Software. Aberto a vagas de estágio.">
+<meta property="og:description" content="Sites e sistemas que as pessoas usam de verdade. Estudante de Engenharia de Software em Ilhabela, SP.">
 <meta property="og:image" content="https://thalles-oliveira.vercel.app/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Thalles Oliveira, desenvolvedor web">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d0c'/%3E%3Ctext x='12' y='42' font-family='monospace' font-size='28' font-weight='700' fill='%234ade80'%3E%3E_%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2315171c'/%3E%3Cpath fill='%23f6c21c' d='M13 14h38v10H37v28H27V24H13z'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="preload" as="image" href="projeto-sorvetes-desktop.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -31,251 +32,344 @@
   "name": "Thalles Oliveira",
   "jobTitle": "Desenvolvedor Web",
   "url": "https://thalles-oliveira.vercel.app/",
-  "image": "https://thalles-oliveira.vercel.app/foto.jpg",
+  "email": "mailto:thallesnascimento64@gmail.com",
+  "telephone": "+55 12 99197-1498",
   "sameAs": ["https://www.linkedin.com/in/thallessoliveira/", "https://github.com/thallesdevv"],
   "address": {"@type": "PostalAddress", "addressLocality": "Ilhabela", "addressRegion": "SP", "addressCountry": "BR"},
   "worksFor": [
     {"@type": "Organization", "name": "Zentra", "url": "https://www.zentrasistemas.com.br/"},
-    {"@type": "Organization", "name": "Fluvi Soluções Digitais"}
+    {"@type": "Organization", "name": "Fluvi Soluções Digitais"},
+    {"@type": "GovernmentOrganization", "name": "Prefeitura Municipal de Ilhabela"}
   ],
   "affiliation": {"@type": "CollegeOrUniversity", "name": "Centro Universitário Módulo"},
-  "knowsAbout": ["HTML5", "CSS3", "JavaScript", "Python", "Git", "GitHub", "SaaS"]
+  "knowsAbout": ["JavaScript", "Python", "HTML", "CSS", "Git", "GitHub", "SaaS", "Suporte de TI"]
 }
 </script>
 <style>
-:root{--bg:#0b0d0c;--win:#111413;--bar:#171b19;--line:#232826;--text:#c9d1cc;--dim:#7f8984;--green:#4ade80;--cyan:#67e8f9;--yellow:#fde68a;--pink:#f9a8d4;--red:#fca5a5}
+:root{
+  --paper:#ffffff;--ink:#15171c;--muted:#5a606b;--rule:#e3e5e9;
+  --sun:#f6c21c;--sun-ink:#1f1800;
+  --navy:#060c24;--navy-ink:#eef2ff;--navy-muted:#b3bfdc;--sky:#6fd3ff;
+  --focus:#1d6bff;
+  --pad:clamp(20px,5vw,56px);--max:1180px;
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
-body{background:var(--bg);background-image:radial-gradient(circle at 50% -10%,rgba(74,222,128,.09),transparent 55%);color:var(--text);font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;line-height:1.75;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 16px;-webkit-font-smoothing:antialiased}
-a{color:var(--cyan);text-decoration:none;border-bottom:1px dashed rgba(103,232,249,.35)}
-a:hover{border-bottom-style:solid}
-::selection{background:var(--green);color:var(--bg)}
-:focus-visible{outline:2px solid var(--green);outline-offset:2px;border-radius:4px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;font-stretch:100%;font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.22em}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:3px}
+::selection{background:var(--sun);color:var(--sun-ink)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-9999px;top:12px;background:var(--ink);color:#fff;padding:10px 14px;border-radius:6px;z-index:10;text-decoration:none}
+.skip:focus{left:var(--pad)}
 
-.win{width:100%;max-width:800px;background:var(--win);border:1px solid var(--line);border-radius:14px;box-shadow:0 30px 80px -30px rgba(0,0,0,.85);overflow:hidden}
-.bar{display:flex;align-items:center;gap:8px;padding:11px 14px;background:var(--bar);border-bottom:1px solid var(--line);font-size:12px;color:var(--dim)}
-.bar i{width:11px;height:11px;border-radius:50%;display:inline-block;flex:none}
-.bar i:nth-child(1){background:#ff5f57}.bar i:nth-child(2){background:#febc2e}.bar i:nth-child(3){background:#28c840}
-.bar .title{flex:1;text-align:center;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.lang{font:inherit;font-size:11px;color:var(--dim);background:none;border:1px solid var(--line);border-radius:6px;padding:2px 8px;cursor:pointer;transition:color .2s,border-color .2s}
-.lang:hover{color:var(--green);border-color:var(--green)}
+/* topo */
+.top .wrap{display:flex;align-items:center;gap:28px;min-height:76px}
+.brand{font-weight:760;font-stretch:115%;font-size:17px;text-decoration:none;margin-right:auto;letter-spacing:-.01em}
+.top nav ul{display:flex;gap:26px;list-style:none}
+.top nav a{text-decoration:none;color:var(--muted);font-size:15.5px}
+.top nav a:hover{color:var(--ink);text-decoration:underline}
+.lang{font:inherit;font-size:14.5px;font-weight:620;color:var(--ink);background:none;border:1.5px solid var(--ink);border-radius:6px;padding:5px 12px;cursor:pointer}
+.lang:hover{background:var(--ink);color:#fff}
 
-.term{padding:22px 24px 24px;cursor:text}
-.blk+.blk{margin-top:16px}
-.cmd{color:var(--dim);white-space:pre-wrap;word-break:break-word}
-.cmd b{color:var(--green);font-weight:500}
-.cmd em{font-style:normal;color:var(--text)}
-.out{padding-left:18px;margin-top:2px}
-.out.fade{animation:in .3s ease}
-@keyframes in{from{opacity:0;transform:translateY(3px)}}
-h1{font-size:clamp(26px,5vw,38px);font-weight:700;color:#fff;letter-spacing:-.02em;line-height:1.2;margin:2px 0}
-.role{color:var(--yellow)}
-.ok{display:inline-flex;align-items:center;gap:8px;color:var(--green);margin-top:2px}
-.ok::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor;animation:blink 2s infinite}
-@keyframes blink{50%{opacity:.3}}
-.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px}
-.d{color:var(--dim)}
-.k{color:#fff}
-.k small{color:var(--dim);font-size:13px}
-.c{color:var(--dim)}
-.p{color:var(--pink)}
-.err{color:var(--red)}
-.links{display:flex;flex-wrap:wrap;gap:4px 22px}
-.help{display:grid;grid-template-columns:130px minmax(0,1fr);gap:0 16px}
-.help span:nth-child(odd){color:var(--green)}
-
-.prompt{display:flex;align-items:center;gap:0;margin-top:16px}
-.prompt label{color:var(--dim);white-space:pre}
-.prompt label b{color:var(--green);font-weight:500}
-.prompt input{flex:1;min-width:0;background:none;border:0;outline:0;color:var(--text);font:inherit;caret-color:var(--green);padding:0}
-.prompt input::placeholder{color:#7a847f}
-.hidden{display:none!important}
-
-.chips{width:100%;max-width:800px;display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.chip{font:inherit;font-size:12px;color:var(--dim);background:var(--win);border:1px solid var(--line);border-radius:8px;padding:5px 11px;cursor:pointer;transition:color .2s,border-color .2s}
-.chip:hover{color:var(--green);border-color:var(--green)}
-.chip.main{color:var(--bg);background:var(--green);border-color:var(--green);font-weight:500}
-.chip.main:hover{color:var(--bg);filter:brightness(1.1)}
-.hint{width:100%;max-width:800px;margin-top:10px;font-size:11.5px;color:var(--dim)}
-
-@media (max-width:600px){
-  body{padding:14px 10px 24px;justify-content:flex-start;font-size:13px}
-  .term{padding:16px 14px 18px}
-  .out{padding-left:0}
-  .row,.help{grid-template-columns:minmax(0,1fr);gap:0}
-  .row+.row{margin-top:8px}
-  .prompt input{font-size:16px}
-  .bar .title{text-align:left}
-  .hint{display:none}
+/* abertura */
+.hero{padding-top:clamp(36px,6vw,80px);padding-bottom:clamp(56px,7vw,88px)}
+h1{font-stretch:125%;font-weight:820;font-size:clamp(50px,13.4vw,182px);line-height:.9;letter-spacing:-.03em;margin-left:-.045em}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+h1 .ln span{display:block}
+@media (prefers-reduced-motion:no-preference){
+  h1 .ln span{animation:rise .95s cubic-bezier(.2,.75,.1,1) both}
+  h1 .ln+.ln span{animation-delay:.09s}
+  @keyframes rise{from{transform:translateY(108%)}}
 }
-@media (prefers-reduced-motion:reduce){.out.fade,.ok::before{animation:none}}
+.hero-body{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);margin-top:clamp(36px,5vw,64px);align-items:end}
+.lede{font-size:clamp(23px,2.5vw,31px);line-height:1.28;font-weight:520;letter-spacing:-.01em;max-width:28ch}
+.sub{color:var(--muted);max-width:38ch}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;font-weight:650;font-size:16px;line-height:1.2;text-decoration:none;padding:13px 20px;border-radius:7px;border:1.5px solid var(--ink);background:var(--ink);color:#fff;transition:background-color .15s,color .15s}
+.btn:hover{background:#000}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn.alt:hover{background:var(--ink);color:#fff}
+.cv{font-weight:620;font-size:16px}
+
+/* títulos de seção */
+h2{font-stretch:125%;font-weight:820;font-size:clamp(38px,5.6vw,68px);line-height:1;letter-spacing:-.025em}
+.head{padding-bottom:clamp(32px,4.5vw,56px)}
+section[id]{scroll-margin-top:12px}
+
+/* projetos */
+.proj{padding-top:clamp(56px,8vw,112px);padding-bottom:clamp(56px,8vw,112px);overflow:hidden}
+.proj-head ::selection{background:var(--sun-ink);color:var(--sun)}
+.proj-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,5.5vw,88px);align-items:center}
+.proj h3{font-stretch:118%;font-weight:780;font-size:clamp(29px,3.4vw,44px);line-height:1.06;letter-spacing:-.02em;max-width:15ch}
+.proj p,.proj ul{margin-top:18px;max-width:44ch}
+.proj ul{padding-left:1.15em}
+.proj li+li{margin-top:7px}
+.proj .btn{margin-top:30px}
+.shots{position:relative;padding:0 0 9% 11%}
+.shot-wide{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:12px}
+.shot-phone{position:absolute;left:0;bottom:0;width:30%;border-radius:22px;border:6px solid #15171c;background:#15171c}
+.proj-head{background:var(--sun);color:var(--sun-ink);padding-top:clamp(44px,6vw,84px)}
+.sorvetes{background:var(--sun);color:var(--sun-ink);padding-top:clamp(36px,4.5vw,64px)}
+.sorvetes .shot-wide{box-shadow:0 0 0 1.5px rgba(31,24,0,.22),0 34px 60px -34px rgba(31,24,0,.55)}
+.sorvetes .shot-phone{box-shadow:0 26px 50px -22px rgba(31,24,0,.6)}
+.sorvetes .btn{background:var(--sun-ink);border-color:var(--sun-ink);color:var(--sun)}
+.sorvetes .btn:hover{background:#000;color:#fff}
+.sorvetes ::selection{background:var(--sun-ink);color:var(--sun)}
+.zentra{background:var(--navy);color:var(--navy-ink)}
+.zentra .proj-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.zentra .shots{order:-1;padding:0 11% 9% 0}
+.zentra .shot-phone{left:auto;right:0;border-color:#26305a;background:#26305a}
+.zentra .shot-wide{box-shadow:0 0 0 1px rgba(111,211,255,.22),0 34px 70px -30px rgba(0,0,0,.9)}
+.zentra p{color:var(--navy-muted)}
+.zentra .btn{background:var(--sky);border-color:var(--sky);color:var(--navy)}
+.zentra .btn:hover{background:#fff;border-color:#fff}
+.zentra :focus-visible{outline-color:var(--sky)}
+.more{padding-top:28px;color:var(--muted)}
+.more a{color:var(--ink);font-weight:620}
+
+/* experiência */
+.xp{padding-top:clamp(88px,11vw,152px)}
+.xp-list{list-style:none;border-top:2px solid var(--ink)}
+.xp-item{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,5fr);gap:12px 32px;padding:28px 0;border-bottom:1px solid var(--rule)}
+.xp-when{color:var(--muted);font-size:15.5px;padding-top:3px}
+.xp-role{font-stretch:110%;font-weight:700;font-size:21px;line-height:1.25;letter-spacing:-.01em}
+.xp-org{color:var(--muted);margin-top:3px}
+
+/* competências e formação */
+.skills{padding-top:clamp(88px,11vw,152px)}
+.skills-grid{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:clamp(36px,6vw,96px);border-top:2px solid var(--ink);padding-top:30px}
+.skills dl{display:grid;grid-template-columns:minmax(0,10.5rem) minmax(0,1fr);gap:16px 28px}
+.skills dt{font-weight:700}
+.edu h3{font-weight:700;font-size:17px;color:var(--muted)}
+.edu p{font-stretch:110%;font-weight:700;font-size:21px;line-height:1.25;margin-top:10px;letter-spacing:-.01em}
+.edu p+p{font-stretch:100%;font-weight:400;font-size:17px;color:var(--muted);margin-top:4px;letter-spacing:0}
+
+/* contato */
+.contact{padding-top:clamp(96px,12vw,168px);padding-bottom:clamp(56px,7vw,88px)}
+.contact-lede{margin-top:18px;color:var(--muted);max-width:44ch}
+.email{display:inline-block;margin-top:clamp(22px,3vw,36px);font-stretch:112%;font-weight:760;font-size:clamp(21px,4.7vw,58px);line-height:1.1;letter-spacing:-.025em;text-decoration-thickness:.07em;text-underline-offset:.16em;overflow-wrap:anywhere}
+.email:hover{text-decoration-color:var(--sun)}
+.contact-list{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 28px;margin-top:clamp(40px,5vw,64px);border-top:2px solid var(--ink);padding-top:22px}
+.contact-list span{display:block;color:var(--muted);font-size:15px}
+.contact-list a{font-weight:620;overflow-wrap:anywhere}
+
+footer{border-top:1px solid var(--rule)}
+footer .wrap{padding-top:26px;padding-bottom:40px;color:var(--muted);font-size:15px}
+
+@media (max-width:900px){
+  .hero-body,.proj-grid,.zentra .proj-grid,.skills-grid{grid-template-columns:minmax(0,1fr)}
+  .zentra .shots{order:0}
+  .xp-item{grid-template-columns:minmax(0,1fr);gap:6px}
+  .xp-when{padding-top:0}
+  .contact-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:700px){
+  .top nav{display:none}
+}
+@media (max-width:520px){
+  body{font-size:16.5px}
+  .skills dl{grid-template-columns:minmax(0,1fr);gap:2px}
+  .skills dd+dt{margin-top:14px}
+  .email{font-stretch:100%;font-size:clamp(19px,5.5vw,26px)}
+  .contact-list{grid-template-columns:minmax(0,1fr)}
+  .shot-phone{border-width:4px;border-radius:16px}
+}
 </style>
 </head>
 <body>
-<main class="win">
-  <div class="bar"><i></i><i></i><i></i><span class="title">thalles@portfolio: ~</span><button class="lang" id="lang" type="button" aria-label="Mudar para inglês">EN</button></div>
-  <div class="term" id="term">
-    <div id="log" aria-live="polite">
-      <!-- conteúdo estático: aparece sem JavaScript e para buscadores -->
-      <div class="blk"><div class="cmd"><b>~</b> $ <em>whoami</em></div><div class="out"><h1>Thalles Oliveira</h1><div class="role">desenvolvedor web · saas · ilhabela, sp</div><div class="ok">aberto a vagas de estágio</div></div></div>
-      <div class="blk"><div class="cmd"><b>~</b> $ <em>cat sobre.txt</em></div><div class="out">Desenvolvo produtos SaaS na Zentra e estudo Engenharia de Software. Crio sites, apps e sistemas que funcionam bem no celular.</div></div>
-      <div class="blk"><div class="cmd"><b>~</b> $ <em>ls experiencia/</em></div><div class="out"><div class="row"><span class="d">set 2026 → hoje</span><span class="k">Desenvolvedor SaaS <small>@ Zentra</small></span></div><div class="row"><span class="d">ago 2026 → hoje</span><span class="k">Estagiário Dev Web <small>@ Fluvi · remoto</small></span></div><div class="row"><span class="d">jul 2026 → hoje</span><span class="k">Estagiário Suporte de TI <small>@ Prefeitura de Ilhabela</small></span></div></div></div>
-      <div class="blk"><div class="cmd"><b>~</b> $ <em>contato --listar</em></div><div class="out links"><a href="curriculo-thalles-oliveira.pdf">curriculo.pdf</a><a href="https://wa.me/5512991971498">whatsapp</a><a href="https://www.linkedin.com/in/thallessoliveira/">linkedin</a><a href="https://github.com/thallesdevv">github</a></div></div>
-    </div>
-    <div class="prompt hidden" id="prompt"><label for="cmd"><b>~</b> $ </label><input id="cmd" aria-label="Digite um comando" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="send" placeholder="digite help"></div>
+<a class="skip" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">Thalles Oliveira</a>
+    <nav aria-label="Seções" data-en-aria-label="Sections">
+      <ul>
+        <li><a href="#projetos" data-i18n="nav.proj">Projetos</a></li>
+        <li><a href="#experiencia" data-i18n="nav.xp">Experiência</a></li>
+        <li><a href="#competencias" data-i18n="nav.skills">Competências</a></li>
+        <li><a href="#contato" data-i18n="nav.contact">Contato</a></li>
+      </ul>
+    </nav>
+    <button class="lang" id="lang" type="button" aria-label="Ver o site em inglês"><span lang="en">English</span></button>
   </div>
+</header>
+
+<main id="conteudo">
+  <section class="hero wrap" aria-labelledby="nome">
+    <h1 id="nome"><span class="ln"><span>Thalles</span></span><span class="ln"><span>Oliveira</span></span></h1>
+    <div class="hero-body">
+      <p class="lede" data-i18n="hero.lede">Faço sites e sistemas que as pessoas usam de verdade, como o cardápio digital de uma sorveteria que existe desde 1947.</p>
+      <div>
+        <p class="sub" data-i18n="hero.sub">Estudante de Engenharia de Software em Ilhabela, SP. Procuro estágio em desenvolvimento de software.</p>
+        <div class="actions">
+          <a class="btn" href="https://wa.me/5512991971498?text=Ol%C3%A1%20Thalles!%20Vim%20pelo%20seu%20portf%C3%B3lio." data-en-href="https://wa.me/5512991971498?text=Hi%20Thalles!%20I%20found%20you%20through%20your%20portfolio." target="_blank" rel="noopener" data-i18n="btn.wa">Chamar no WhatsApp</a>
+          <a class="btn alt" href="mailto:thallesnascimento64@gmail.com" data-i18n="btn.mail">Enviar e-mail</a>
+          <a class="cv" href="curriculo-thalles-oliveira.pdf" data-en-href="resume-thalles-oliveira.pdf" target="_blank" rel="noopener" data-i18n="btn.cv">Baixar currículo em PDF</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projetos" aria-labelledby="t-projetos">
+    <div class="proj-head"><div class="wrap"><h2 id="t-projetos" data-i18n="proj.title">Projetos</h2></div></div>
+
+    <article class="proj sorvetes" aria-labelledby="t-sorvetes">
+      <div class="wrap proj-grid">
+        <div>
+          <h3 id="t-sorvetes" data-i18n="sorv.title">Cardápio digital da Sorvetes Rocha</h3>
+          <p data-i18n="sorv.text">Sorveteria tradicional do Centro Histórico de São Sebastião, aberta desde 1947. O cliente aponta a câmera para o QR Code ou encosta o celular no selo NFC e o cardápio abre na hora, sem instalar nada.</p>
+          <ul>
+            <li data-i18n="sorv.li1">Busca por sabor e filtros de sem lactose, vegano e zero açúcar</li>
+            <li data-i18n="sorv.li2">Mostra se a loja está aberta agora, pelo horário de funcionamento real</li>
+            <li data-i18n="sorv.li3">Feito primeiro para o celular, com HTML, CSS e JavaScript</li>
+          </ul>
+          <a class="btn" href="https://cardapio-sorveteria-rocha.vercel.app/" target="_blank" rel="noopener" data-i18n="sorv.btn">Abrir o cardápio</a>
+        </div>
+        <figure class="shots">
+          <img class="shot-wide" src="projeto-sorvetes-desktop.jpg" width="1600" height="1000" alt="Cardápio da Sorvetes Rocha no computador, com o selo da sorveteria, a busca e os filtros" data-en-alt="The Sorvetes Rocha menu on a computer, with the shop's badge, search and filters">
+          <img class="shot-phone" src="projeto-sorvetes-celular.jpg" width="660" height="1427" alt="O mesmo cardápio no celular, com as categorias de picolés" data-en-alt="The same menu on a phone, showing the popsicle categories">
+        </figure>
+      </div>
+    </article>
+
+    <article class="proj zentra" aria-labelledby="t-zentra">
+      <div class="wrap proj-grid">
+        <div>
+          <h3 id="t-zentra">Zentra</h3>
+          <p data-i18n="zen.text">Empresa de software que eu co-fundei. Desenvolvo sites, aplicativos e sistemas sob medida para clientes, do planejamento à publicação, e criei o nosso cardápio digital por QR Code e NFC.</p>
+          <a class="btn" href="https://www.zentrasistemas.com.br/" target="_blank" rel="noopener" data-i18n="zen.btn">Conhecer a Zentra</a>
+        </div>
+        <figure class="shots">
+          <img class="shot-wide" src="projeto-zentra-desktop.jpg" width="1600" height="1000" loading="lazy" alt="Site da Zentra no computador, com o símbolo Z em azul" data-en-alt="The Zentra website on a computer, with the blue Z symbol">
+          <img class="shot-phone" src="projeto-zentra-celular.jpg" width="660" height="1427" loading="lazy" alt="Site da Zentra no celular" data-en-alt="The Zentra website on a phone">
+        </figure>
+      </div>
+    </article>
+
+    <p class="wrap more"><span data-i18n="more.text">Mais código no meu GitHub:</span> <a href="https://github.com/thallesdevv" target="_blank" rel="noopener">github.com/thallesdevv</a></p>
+  </section>
+
+  <section class="xp wrap" id="experiencia" aria-labelledby="t-xp">
+    <div class="head"><h2 id="t-xp" data-i18n="xp.title">Experiência</h2></div>
+    <ol class="xp-list">
+      <li class="xp-item">
+        <p class="xp-when" data-i18n="xp1.when">Desde set 2026</p>
+        <div><p class="xp-role" data-i18n="xp1.role">Desenvolvedor SaaS</p><p class="xp-org">Zentra</p></div>
+        <p data-i18n="xp1.what">Sites, aplicativos e sistemas sob medida para clientes, do planejamento à publicação.</p>
+      </li>
+      <li class="xp-item">
+        <p class="xp-when" data-i18n="xp2.when">Desde ago 2026</p>
+        <div><p class="xp-role" data-i18n="xp2.role">Estagiário de Desenvolvimento Web</p><p class="xp-org" data-i18n="xp2.org">Fluvi Soluções Digitais, remoto</p></div>
+        <p data-i18n="xp2.what">Manutenção e atualização de sites, ajustes em páginas e correção de problemas no funcionamento.</p>
+      </li>
+      <li class="xp-item">
+        <p class="xp-when" data-i18n="xp3.when">Desde jul 2026</p>
+        <div><p class="xp-role" data-i18n="xp3.role">Suporte Técnico N1, estágio</p><p class="xp-org" data-i18n="xp3.org">Prefeitura Municipal de Ilhabela</p></div>
+        <p data-i18n="xp3.what">Atendimento a usuários e chamados, diagnóstico de hardware e software e manutenção de computadores.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="skills wrap" id="competencias" aria-labelledby="t-skills">
+    <div class="head"><h2 id="t-skills" data-i18n="skills.title">Competências</h2></div>
+    <div class="skills-grid">
+      <dl>
+        <dt data-i18n="sk1.t">Linguagens</dt><dd data-i18n="sk1.d">JavaScript, Python, HTML e CSS</dd>
+        <dt>Web</dt><dd data-i18n="sk2.d">Sites responsivos pensados primeiro para o celular, produtos SaaS e publicação na Vercel</dd>
+        <dt data-i18n="sk3.t">Ferramentas</dt><dd>Git e GitHub</dd>
+        <dt data-i18n="sk4.t">Suporte de TI</dt><dd data-i18n="sk4.d">Atendimento a usuários, gestão de chamados, hardware e software e manutenção de computadores</dd>
+      </dl>
+      <div class="edu">
+        <h3 data-i18n="edu.title">Formação</h3>
+        <p data-i18n="edu.course">Engenharia de Software</p>
+        <p data-i18n="edu.where">Centro Universitário Módulo, em andamento</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact wrap" id="contato" aria-labelledby="t-contato">
+    <h2 id="t-contato" data-i18n="contact.title">Contato</h2>
+    <p class="contact-lede" data-i18n="contact.lede">Me chame pelo WhatsApp ou mande um e-mail.</p>
+    <a class="email" href="mailto:thallesnascimento64@gmail.com">thallesnascimento64@gmail.com</a>
+    <ul class="contact-list">
+      <li><span>WhatsApp</span><a href="https://wa.me/5512991971498?text=Ol%C3%A1%20Thalles!%20Vim%20pelo%20seu%20portf%C3%B3lio." data-en-href="https://wa.me/5512991971498?text=Hi%20Thalles!%20I%20found%20you%20through%20your%20portfolio." target="_blank" rel="noopener">+55 12 99197-1498</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/thallessoliveira/" target="_blank" rel="noopener">in/thallessoliveira</a></li>
+      <li><span>GitHub</span><a href="https://github.com/thallesdevv" target="_blank" rel="noopener">thallesdevv</a></li>
+      <li><span data-i18n="contact.cv">Currículo</span><a href="curriculo-thalles-oliveira.pdf" data-en-href="resume-thalles-oliveira.pdf" target="_blank" rel="noopener" data-i18n="contact.cvlink">Baixar em PDF</a></li>
+    </ul>
+  </section>
 </main>
-<div class="chips hidden" id="chips" role="group" aria-label="Atalhos de comandos"></div>
-<p class="hint hidden" id="hint"></p>
+
+<footer>
+  <div class="wrap"><p data-i18n="footer">© 2026 Thalles Oliveira, Ilhabela, SP</p></div>
+</footer>
 
 <script>
 (function(){
-  var WA="https://wa.me/5512991971498?text=Ol%C3%A1%20Thalles!%20Vim%20pelo%20seu%20portf%C3%B3lio.";
-  var LI="https://www.linkedin.com/in/thallessoliveira/", GH="https://github.com/thallesdevv";
-  var L={
-    pt:{
-      role:"desenvolvedor web · saas · ilhabela, sp", open:"aberto a vagas de estágio", now:"hoje",
-      sobre:"Desenvolvo produtos SaaS na Zentra e estudo Engenharia de Software.<br>Crio sites, apps e sistemas que funcionam bem no celular, do planejamento ao deploy.",
-      xp:[["set 2026","Desenvolvedor SaaS","Zentra"],["ago 2026","Estagiário Dev Web","Fluvi · remoto"],["jul 2026","Estagiário Suporte de TI","Prefeitura de Ilhabela"]],
-      pj:[["em produção","zentra","https://www.zentrasistemas.com.br/","sites, apps e sistemas · cardápio NFC + QR"],["no ar","cardapio-sorvetes-rocha","https://cardapio-sorveteria-rocha.vercel.app/","html · css · js · mobile first"]],
-      more:"mais projetos",
-      edu:'Engenharia de Software <span class="c">— Centro Universitário Módulo (em formação)</span>',
-      cv:"curriculo-thalles-oliveira.pdf", cvName:"curriculo.pdf",
-      ph:"digite help", hint:"dica: clique em qualquer lugar para pular a animação · ↑ ↓ histórico · tab completa",
-      intro:[["whoami","whoami"],["cat sobre.txt","sobre"],["ls experiencia/","experiencia"],["ls projetos/","projetos"],["cat formacao.txt","formacao"],["contato --listar","contato"]],
-      help:[["sobre","quem sou eu"],["experiencia","onde trabalho"],["projetos","o que já coloquei no ar"],["formacao","faculdade"],["contato","links e WhatsApp"],["curriculo","abre o PDF"],["whatsapp","me chama direto"],["lang en","switch to English"],["clear","limpa a tela"]],
-      notfound:function(c){return 'comando não encontrado: <span class="k">'+c+'</span> · digite <span class="k">help</span>'},
-      opening:function(n){return '<span class="c">abrindo '+n+'…</span>'},
-      sudo:'<span style="color:var(--green)">permissão concedida ✓</span> me chama no <a href="'+WA+'" target="_blank" rel="noopener">whatsapp</a> e a gente conversa.',
-      ls:'sobre.txt  experiencia/  projetos/  formacao.txt  curriculo.pdf',
-      exit:'daqui não tem saída 😄 digite <span class="k">contato</span>',
-      lang:"idioma: português ✓",
-      chips:["sobre","experiencia","projetos","contato","help","clear"], cvChip:"curriculo.pdf ↓",
-      inputLabel:"Digite um comando", chipsLabel:"Atalhos de comandos", langLabel:"Mudar para inglês"
-    },
-    en:{
-      role:"web developer · saas · ilhabela, brazil", open:"open to internship roles", now:"now",
-      sobre:"I build SaaS products at Zentra and study Software Engineering.<br>I create sites, apps and systems that work great on mobile, from planning to deploy.",
-      xp:[["Sep 2026","SaaS Developer","Zentra"],["Aug 2026","Web Dev Intern","Fluvi · remote"],["Jul 2026","IT Support Intern","Ilhabela City Hall"]],
-      pj:[["in production","zentra","https://www.zentrasistemas.com.br/","sites, apps and systems · NFC + QR menu"],["live","sorvetes-rocha-menu","https://cardapio-sorveteria-rocha.vercel.app/","html · css · js · mobile first"]],
-      more:"more projects",
-      edu:'Software Engineering <span class="c">— Centro Universitário Módulo (in progress)</span>',
-      cv:"resume-thalles-oliveira.pdf", cvName:"resume.pdf",
-      ph:"type help", hint:"tip: click anywhere to skip the animation · ↑ ↓ history · tab completes",
-      intro:[["whoami","whoami"],["cat about.txt","sobre"],["ls experience/","experiencia"],["ls projects/","projetos"],["cat education.txt","formacao"],["contact --list","contato"]],
-      help:[["about","who I am"],["experience","where I work"],["projects","what I've shipped"],["education","degree"],["contact","links and WhatsApp"],["resume","opens the PDF"],["whatsapp","message me"],["lang pt","mudar para português"],["clear","clear the screen"]],
-      notfound:function(c){return 'command not found: <span class="k">'+c+'</span> · type <span class="k">help</span>'},
-      opening:function(n){return '<span class="c">opening '+n+'…</span>'},
-      sudo:'<span style="color:var(--green)">permission granted ✓</span> message me on <a href="'+WA+'" target="_blank" rel="noopener">whatsapp</a> and let\'s talk.',
-      ls:'about.txt  experience/  projects/  education.txt  resume.pdf',
-      exit:'there\'s no exit here 😄 type <span class="k">contact</span>',
-      lang:"language: english ✓",
-      chips:["about","experience","projects","contact","help","clear"], cvChip:"resume.pdf ↓",
-      inputLabel:"Type a command", chipsLabel:"Command shortcuts", langLabel:"Switch to Portuguese"
+  var EN={
+    "skip":"Skip to content",
+    "nav.proj":"Projects","nav.xp":"Experience","nav.skills":"Skills","nav.contact":"Contact",
+    "hero.lede":"I build websites and systems that people actually use, like the digital menu of an ice cream shop that has been open since 1947.",
+    "hero.sub":"Software Engineering student in Ilhabela, Brazil. Looking for a software development internship.",
+    "btn.wa":"Message me on WhatsApp","btn.mail":"Send an email","btn.cv":"Download resume (PDF)",
+    "proj.title":"Projects",
+    "sorv.title":"Digital menu for Sorvetes Rocha",
+    "sorv.text":"A traditional ice cream shop in the historic center of São Sebastião, Brazil, open since 1947. Customers point their camera at the QR code or tap their phone on the NFC tag, and the menu opens right away, with nothing to install.",
+    "sorv.li1":"Search by flavor, with lactose-free, vegan and sugar-free filters",
+    "sorv.li2":"Shows whether the shop is open right now, based on its real opening hours",
+    "sorv.li3":"Built mobile-first with HTML, CSS and JavaScript",
+    "sorv.btn":"Open the menu",
+    "zen.text":"The software company I co-founded. I build custom websites, apps and systems for clients, from planning to launch, and I created our QR code and NFC digital menu.",
+    "zen.btn":"Visit Zentra",
+    "more.text":"More code on my GitHub:",
+    "xp.title":"Experience",
+    "xp1.when":"Since Sep 2026","xp1.role":"SaaS Developer","xp1.what":"Custom websites, apps and systems for clients, from planning to launch.",
+    "xp2.when":"Since Aug 2026","xp2.role":"Web Development Intern","xp2.org":"Fluvi Soluções Digitais, remote","xp2.what":"Maintaining and updating websites, adjusting pages and fixing issues that affect how they work.",
+    "xp3.when":"Since Jul 2026","xp3.role":"Tier 1 IT Support, internship","xp3.org":"Ilhabela City Hall","xp3.what":"User support and tickets, hardware and software troubleshooting, and computer maintenance.",
+    "skills.title":"Skills",
+    "sk1.t":"Languages","sk1.d":"JavaScript, Python, HTML and CSS",
+    "sk2.d":"Responsive, mobile-first websites, SaaS products and deployment on Vercel",
+    "sk3.t":"Tools",
+    "sk4.t":"IT support","sk4.d":"User support, ticket management, hardware and software, and computer maintenance",
+    "edu.title":"Education","edu.course":"Software Engineering","edu.where":"Centro Universitário Módulo, in progress",
+    "contact.title":"Contact","contact.lede":"Message me on WhatsApp or send me an email.",
+    "contact.cv":"Resume","contact.cvlink":"Download PDF",
+    "footer":"© 2026 Thalles Oliveira, Ilhabela, Brazil"
+  };
+  var nodes=document.querySelectorAll("[data-i18n]"),PT={},i;
+  for(i=0;i<nodes.length;i++)PT[nodes[i].getAttribute("data-i18n")]=nodes[i].innerHTML;
+  var attrNodes=document.querySelectorAll("[data-en-href],[data-en-alt],[data-en-aria-label]"),ATTRS=["href","alt","aria-label"];
+  var btn=document.getElementById("lang");
+
+  function apply(lang){
+    var en=lang==="en",j,n,a,k;
+    for(j=0;j<nodes.length;j++){k=nodes[j].getAttribute("data-i18n");nodes[j].innerHTML=en&&EN[k]!=null?EN[k]:PT[k]}
+    for(j=0;j<attrNodes.length;j++){
+      n=attrNodes[j];
+      for(k=0;k<ATTRS.length;k++){
+        a=ATTRS[k];if(!n.hasAttribute("data-en-"+a))continue;
+        if(!n.hasAttribute("data-pt-"+a))n.setAttribute("data-pt-"+a,n.getAttribute(a)||"");
+        n.setAttribute(a,n.getAttribute((en?"data-en-":"data-pt-")+a));
+      }
     }
-  };
-  var lang="pt"; try{if(localStorage.getItem("lang")==="en")lang="en"}catch(e){}
-  function t(){return L[lang]}
-
-  var R={
-    whoami:function(){return '<h1>Thalles Oliveira</h1><div class="role">'+t().role+'</div><div class="ok">'+t().open+'</div>'},
-    sobre:function(){return t().sobre},
-    experiencia:function(){return t().xp.map(function(x){return '<div class="row"><span class="d">'+x[0]+' → '+t().now+'</span><span class="k">'+x[1]+' <small>@ '+x[2]+'</small></span></div>'}).join("")},
-    projetos:function(){return t().pj.map(function(x){return '<div class="row"><span class="d"><span class="p">●</span> '+x[0]+'</span><span class="k"><a href="'+x[2]+'" target="_blank" rel="noopener">'+x[1]+'</a> <small>'+x[3]+'</small></span></div>'}).join("")+'<div class="row"><span class="d"><span class="p">●</span> github</span><span class="k"><a href="'+GH+'" target="_blank" rel="noopener">'+t().more+'</a> <small>python · javascript</small></span></div>'},
-    formacao:function(){return t().edu},
-    contato:function(){return '<div class="links"><a href="'+t().cv+'" target="_blank" rel="noopener">'+t().cvName+'</a><a href="'+WA+'" target="_blank" rel="noopener">whatsapp</a><a href="'+LI+'" target="_blank" rel="noopener">linkedin</a><a href="'+GH+'" target="_blank" rel="noopener">github</a></div><div class="c">+55 12 99197-1498</div>'},
-    help:function(){return '<div class="help">'+t().help.map(function(h){return '<span>'+h[0]+'</span><span class="c">'+h[1]+'</span>'}).join("")+'</div>'}
-  };
-  var alias={
-    "whoami":"whoami",
-    "sobre":"sobre","about":"sobre","cat sobre.txt":"sobre","cat about.txt":"sobre",
-    "experiencia":"experiencia","experiência":"experiencia","experience":"experiencia","ls experiencia":"experiencia","ls experiencia/":"experiencia","ls experience/":"experiencia",
-    "projetos":"projetos","projects":"projetos","ls projetos":"projetos","ls projetos/":"projetos","ls projects/":"projetos",
-    "formacao":"formacao","formação":"formacao","education":"formacao","cat formacao.txt":"formacao","cat education.txt":"formacao",
-    "contato":"contato","contact":"contato","contato --listar":"contato","contact --list":"contato",
-    "help":"help","ajuda":"help","?":"help"
-  };
-  var names=["help","sobre","experiencia","projetos","formacao","contato","curriculo","whatsapp","linkedin","github","clear","lang en","lang pt","about","experience","projects","education","contact","resume","whoami"];
-
-  var log=document.getElementById("log"),term=document.getElementById("term"),prompt=document.getElementById("prompt"),
-      input=document.getElementById("cmd"),chips=document.getElementById("chips"),hint=document.getElementById("hint"),langBtn=document.getElementById("lang");
-  var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches, skip=reduce, busy=false, hist=[], hi=0;
-
-  function esc(s){return s.replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
-  function sleep(ms){return new Promise(function(r){setTimeout(r,skip?0:ms)})}
-  function scrollEnd(){if(prompt.classList.contains("hidden"))return;var r=prompt.getBoundingClientRect();if(r.bottom>window.innerHeight)window.scrollBy(0,r.bottom-window.innerHeight+40)}
-
-  async function line(cmdText,html){
-    var blk=document.createElement("div");blk.className="blk";
-    var c=document.createElement("div");c.className="cmd";c.innerHTML='<b>~</b> $ <em></em>';blk.appendChild(c);log.appendChild(blk);
-    var em=c.querySelector("em");
-    if(skip){em.textContent=cmdText}else{for(var i=0;i<cmdText.length;i++){if(skip){em.textContent=cmdText;break}em.textContent+=cmdText[i];await sleep(22)}await sleep(120)}
-    if(html!=null){var o=document.createElement("div");o.className="out"+(skip?"":" fade");o.innerHTML=html;blk.appendChild(o)}
-    scrollEnd();
+    document.documentElement.lang=en?"en":"pt-BR";
+    document.title=en?"Thalles Oliveira | Web Developer":"Thalles Oliveira | Desenvolvedor Web";
+    btn.innerHTML=en?'<span lang="pt-BR">Português</span>':'<span lang="en">English</span>';
+    btn.setAttribute("aria-label",en?"View the site in Portuguese":"Ver o site em inglês");
   }
 
-  function renderChips(){
-    chips.innerHTML="";
-    var cv=document.createElement("button");cv.className="chip main";cv.type="button";cv.textContent=t().cvChip;
-    cv.onclick=function(){window.open(t().cv,"_blank","noopener")};chips.appendChild(cv);
-    t().chips.forEach(function(n){var b=document.createElement("button");b.className="chip";b.type="button";b.textContent=n;b.onclick=function(){run(n)};chips.appendChild(b)});
-    input.placeholder=t().ph;input.setAttribute("aria-label",t().inputLabel);hint.textContent=t().hint;
-    langBtn.textContent=lang==="en"?"PT":"EN";langBtn.setAttribute("aria-label",t().langLabel);chips.setAttribute("aria-label",t().chipsLabel);
-    document.documentElement.lang=lang==="en"?"en":"pt-BR";
-  }
-
-  async function intro(){
-    busy=true;log.setAttribute("aria-live","off");log.innerHTML=""; // a animação não é lida letra por letra pelo leitor de tela
-    var seq=t().intro;
-    for(var i=0;i<seq.length;i++){await line(seq[i][0],R[seq[i][1]]());await sleep(160)}
-    busy=false;skip=reduce;log.setAttribute("aria-live","polite");
-    prompt.classList.remove("hidden");chips.classList.remove("hidden");hint.classList.remove("hidden");
-    if(matchMedia("(pointer:fine)").matches)input.focus({preventScroll:true});
-  }
-
-  function setLang(l){lang=l;try{localStorage.setItem("lang",l)}catch(e){}renderChips()}
-
-  async function run(raw){
-    if(busy)return;
-    var c=raw.trim();if(!c)return;
-    hist.push(c);hi=hist.length;
-    var k=c.toLowerCase().replace(/\s+/g," ");
-    if(k==="clear"||k==="cls"){log.innerHTML="";return}
-    busy=true;var keep=skip;skip=true;
-    var out;
-    if(alias[k]){out=R[alias[k]]()}
-    else if(k==="lang en"||k==="en"||k==="english"){setLang("en");out=t().lang}
-    else if(k==="lang pt"||k==="pt"||k==="portugues"||k==="português"){setLang("pt");out=t().lang}
-    else if(/^(curriculo|currículo|cv|resume|cat curriculo\.pdf|cat resume\.pdf)$/.test(k)){out=t().opening(t().cvName);window.open(t().cv,"_blank","noopener")}
-    else if(k==="whatsapp"||k==="wpp"||k==="zap"){out=t().opening("whatsapp");window.open(WA,"_blank","noopener")}
-    else if(k==="linkedin"){out=t().opening("linkedin");window.open(LI,"_blank","noopener")}
-    else if(k==="github"){out=t().opening("github");window.open(GH,"_blank","noopener")}
-    else if(k==="ls"||k==="ls -la"||k==="ls -a"){out=t().ls}
-    else if(/^sudo (contratar|hire)/.test(k)){out=t().sudo}
-    else if(k==="pwd"){out="/home/thalles/portfolio"}
-    else if(k==="date"){out=new Date().toLocaleString(lang==="en"?"en-US":"pt-BR")}
-    else if(k==="exit"){out=t().exit}
-    else{out='<span class="err">'+t().notfound(esc(c))+'</span>'}
-    await line(c,out);
-    busy=false;skip=keep;scrollEnd();
-  }
-
-  input.addEventListener("keydown",function(e){
-    if(e.key==="Enter"){var v=input.value;input.value="";run(v)}
-    else if(e.key==="ArrowUp"){if(hi>0){hi--;input.value=hist[hi]}e.preventDefault()}
-    else if(e.key==="ArrowDown"){if(hi<hist.length-1){hi++;input.value=hist[hi]}else{hi=hist.length;input.value=""}e.preventDefault()}
-    else if(e.key==="Tab"){var v2=input.value.toLowerCase();if(v2){var m=names.filter(function(n){return n.indexOf(v2)===0});if(m.length)input.value=m[0]}e.preventDefault()}
-    else if(e.key==="l"&&e.ctrlKey){e.preventDefault();log.innerHTML=""}
+  var lang="pt",q=/[?&]lang=(en|pt)\b/.exec(location.search);
+  try{if(localStorage.getItem("lang")==="en")lang="en"}catch(e){}
+  if(q)lang=q[1];
+  if(lang==="en")apply("en");
+  btn.addEventListener("click",function(){
+    lang=lang==="en"?"pt":"en";apply(lang);
+    try{localStorage.setItem("lang",lang)}catch(e){}
   });
-  term.addEventListener("click",function(e){
-    if(busy){skip=true;return}
-    if(!e.target.closest("a")&&!String(window.getSelection()))input.focus({preventScroll:true});
-  });
-  document.addEventListener("keydown",function(){if(busy)skip=true},true);
-  document.addEventListener("pointerdown",function(){if(busy)skip=true},true);
-  langBtn.addEventListener("click",function(e){e.stopPropagation();if(busy)return;setLang(lang==="en"?"pt":"en");skip=true;intro()});
-
-  renderChips();intro();
 })();
 </script>
 </body>

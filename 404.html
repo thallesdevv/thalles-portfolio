@@ -3,56 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>404 · página não encontrada | Thalles Oliveira</title>
+<title>Página não encontrada | Thalles Oliveira</title>
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0b0d0c">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d0c'/%3E%3Ctext x='12' y='42' font-family='monospace' font-size='28' font-weight='700' fill='%234ade80'%3E%3E_%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2315171c'/%3E%3Cpath fill='%23f6c21c' d='M13 14h38v10H37v28H27V24H13z'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
 <style>
-:root{--bg:#0b0d0c;--win:#111413;--bar:#171b19;--line:#232826;--text:#c9d1cc;--dim:#7f8984;--green:#4ade80;--cyan:#67e8f9;--red:#fca5a5}
+:root{--paper:#fff;--ink:#15171c;--muted:#5a606b;--sun:#f6c21c;--sun-ink:#1f1800;--focus:#1d6bff;--pad:clamp(20px,5vw,56px)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
-body{background:var(--bg);background-image:radial-gradient(circle at 50% -10%,rgba(74,222,128,.09),transparent 55%);color:var(--text);font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;line-height:1.75;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px 16px;-webkit-font-smoothing:antialiased}
-a{color:var(--cyan);text-decoration:none;border-bottom:1px dashed rgba(103,232,249,.35)}
-a:hover{border-bottom-style:solid}
-::selection{background:var(--green);color:var(--bg)}
-:focus-visible{outline:2px solid var(--green);outline-offset:2px;border-radius:4px}
-.win{width:100%;max-width:640px;background:var(--win);border:1px solid var(--line);border-radius:14px;box-shadow:0 30px 80px -30px rgba(0,0,0,.85);overflow:hidden}
-.bar{display:flex;align-items:center;gap:8px;padding:11px 14px;background:var(--bar);border-bottom:1px solid var(--line);font-size:12px;color:var(--dim)}
-.bar i{width:11px;height:11px;border-radius:50%;display:inline-block;flex:none}
-.bar i:nth-child(1){background:#ff5f57}.bar i:nth-child(2){background:#febc2e}.bar i:nth-child(3){background:#28c840}
-.bar span{flex:1;text-align:center;margin-right:49px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.term{padding:22px 24px 24px}
-.blk+.blk{margin-top:16px}
-.cmd{color:var(--dim);word-break:break-word}
-.cmd b{color:var(--green);font-weight:500}
-.cmd em{font-style:normal;color:var(--text)}
-.out{padding-left:18px;margin-top:2px}
-h1{font-size:clamp(26px,5vw,38px);font-weight:700;color:#fff;letter-spacing:-.02em;line-height:1.2;margin:2px 0}
-.err{color:var(--red)}
-.c{color:var(--dim)}
-.cursor{display:inline-block;width:8px;height:1.1em;background:var(--green);vertical-align:text-bottom;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-@media (max-width:600px){
-  body{padding:14px 10px 24px;font-size:13px}
-  .term{padding:16px 14px 18px}
-  .out{padding-left:0}
-}
-@media (prefers-reduced-motion:reduce){.cursor{animation:none}}
+body{font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
+a{color:inherit;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.22em}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:3px}
+main{flex:1;width:100%;max-width:1180px;margin:0 auto;padding:clamp(48px,9vw,120px) var(--pad)}
+h1{font-stretch:125%;font-weight:820;font-size:clamp(96px,24vw,300px);line-height:.85;letter-spacing:-.04em;margin-left:-.05em}
+.what{margin-top:clamp(28px,4vw,48px);font-size:clamp(23px,2.5vw,31px);line-height:1.28;font-weight:520;letter-spacing:-.01em;max-width:28ch}
+.path{font-weight:700;overflow-wrap:anywhere}
+.en{color:var(--muted);margin-top:10px;max-width:44ch}
+.btn{display:inline-flex;margin-top:32px;font-weight:650;font-size:16px;text-decoration:none;padding:13px 20px;border-radius:7px;background:var(--ink);color:#fff}
+.btn:hover{background:#000}
+.band{height:clamp(56px,9vw,120px);background:var(--sun)}
 </style>
 </head>
 <body>
-<main class="win">
-  <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>thalles@portfolio: ~</span></div>
-  <div class="term">
-    <div class="blk"><div class="cmd"><b>~</b> $ <em>cd <span id="path">/esta-pagina</span></em></div><div class="out"><h1>404</h1><div class="err">cd: página não encontrada <span class="c">· page not found</span></div></div></div>
-    <div class="blk"><div class="cmd"><b>~</b> $ <em>help</em></div><div class="out">Esse endereço não existe ou mudou de lugar.<br><span class="c">This address doesn't exist or has moved.</span></div></div>
-    <div class="blk"><div class="cmd"><b>~</b> $ <em>cd ~</em></div><div class="out"><a href="/">voltar para o início <span class="c">· back home</span></a></div></div>
-    <div class="blk" aria-hidden="true"><div class="cmd"><b>~</b> $ <span class="cursor"></span></div></div>
-  </div>
+<main>
+  <h1>404</h1>
+  <p class="what">O endereço <span class="path" id="path">que você abriu</span> não existe ou mudou de lugar.</p>
+  <p class="en" lang="en">This page doesn't exist or has moved.</p>
+  <a class="btn" href="/">Voltar para o início</a>
 </main>
+<div class="band" aria-hidden="true"></div>
 <script>
 (function(){
   var p=location.pathname||"";try{p=decodeURIComponent(p)}catch(e){}
